@@ -1,0 +1,28 @@
+# Local Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+# Local secrets
+.env
+.env.*
+!.env.example
+# Dependencies, editor state, and runtime data
+node_modules/
+.idea/
+.vscode/
+.jbeval/
+.DS_Store
+Thumbs.db
+*.log
+log/
+logs/
+upload/
+uploads/
+pdf_md/
